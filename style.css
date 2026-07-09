@@ -1,0 +1,75 @@
+body{
+margin:0;
+font-family:Arial;
+}
+
+h2{
+text-align:center;
+background:#1e3a8a;
+color:white;
+padding:15px;
+}
+
+#map{
+height:90vh;
+width:100%;
+}
+
+
+/* Popup Design */
+
+.machine-popup{
+width:260px;
+}
+
+
+.machine-popup img{
+
+width:100%;
+height:140px;
+object-fit:cover;
+border-radius:12px;
+
+}
+
+
+.title{
+
+font-size:20px;
+font-weight:bold;
+margin-top:10px;
+
+}
+
+
+.info{
+
+line-height:1.8;
+font-size:14px;
+
+}
+
+
+.status{
+
+background:#facc15;
+padding:5px 10px;
+border-radius:20px;
+
+}
+
+
+.button{
+
+    display:block;
+    background:#e8acea;
+    color:white;
+    text-align:center;
+    padding:12px;
+    margin-top:15px;
+    border-radius:10px;
+    text-decoration:none;
+    font-weight:bold;
+    font-size:15px;
+
+}
